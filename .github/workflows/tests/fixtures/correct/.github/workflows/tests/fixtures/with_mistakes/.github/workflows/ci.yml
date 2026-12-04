@@ -1,0 +1,27 @@
+name: CI with SBOM (contains path bugs)
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate SBOM
+        run: syft dir:. -o cyclonedx-json=sbom/app-sbom.json
+      - name: Scan SBOM for vulnerabilities
+        run: grype sbom:./sbom.json --fail-on high            # BUG: wrong path
+
+  scan-in-other-job:
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Scan SBOM (never handed over)
+        run: trivy sbom reports/bom.json                       # BUG: file only existed in job 'build'
+
+  workdir-bug:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate in sub folder
+        working-directory: backend
+        run: cdxgen -o bom.json .
+      - name: Scan from repo root
+        run: grype sbom:bom.json || true                        # BUG: other directory + failure hidden
