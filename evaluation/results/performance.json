@@ -1,0 +1,45 @@
+{
+ "machine": "x86_64",
+ "python": "3.13.18",
+ "files": 350,
+ "mean_ms": 1.292,
+ "median_ms": 1.056,
+ "p95_ms": 2.128,
+ "max_ms": 2.75,
+ "total_s_for_350": 0.452,
+ "scaling": [
+  {
+   "jobs": 10,
+   "steps": 20,
+   "lines": 62,
+   "ms": 7.1
+  },
+  {
+   "jobs": 50,
+   "steps": 100,
+   "lines": 302,
+   "ms": 28.7
+  },
+  {
+   "jobs": 100,
+   "steps": 200,
+   "lines": 602,
+   "ms": 52.7
+  },
+  {
+   "jobs": 200,
+   "steps": 400,
+   "lines": 1202,
+   "ms": 111.2
+  },
+  {
+   "jobs": 400,
+   "steps": 800,
+   "lines": 2402,
+   "ms": 239.1
+  }
+ ],
+ "peak_mem_mb_400_jobs": 4.2,
+ "peak_mem_mb_one_file": 0.015,
+ "cli_whole_process_s": 0.094
+}

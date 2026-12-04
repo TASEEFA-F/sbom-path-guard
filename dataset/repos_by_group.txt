@@ -1,0 +1,32 @@
+anchore/syft anchore/grype anchore/sbom-action anchore/scan-action anchore/quill anchore/grype-db anchore/stereoscope anchore/syft-action
+aquasecurity/trivy aquasecurity/trivy-action aquasecurity/tracee aquasecurity/trivy-operator aquasecurity/starboard aquasecurity/kube-bench
+CycloneDX/cdxgen CycloneDX/cyclonedx-node-npm CycloneDX/cyclonedx-python CycloneDX/cyclonedx-gomod CycloneDX/cyclonedx-maven-plugin CycloneDX/cyclonedx-gradle-plugin CycloneDX/cyclonedx-cli CycloneDX/specification CycloneDX/cyclonedx-dotnet CycloneDX/cyclonedx-rust-cargo CycloneDX/cyclonedx-javascript-library CycloneDX/cyclonedx-php-composer CycloneDX/sbom-utility CycloneDX/gh-node-module-generate-sbom CycloneDX/gh-python-generate-sbom CycloneDX/cyclonedx-core-java CycloneDX/cyclonedx-python-lib
+kubernetes-sigs/bom kubernetes-sigs/release-sdk kubernetes/release kubernetes-sigs/release-actions
+sigstore/cosign sigstore/rekor sigstore/fulcio sigstore/sigstore-go sigstore/gitsign sigstore/policy-controller sigstore/sigstore-python sigstore/sigstore-js
+slsa-framework/slsa-github-generator slsa-framework/slsa-verifier slsa-framework/slsa
+google/osv-scanner google/osv.dev ossf/scorecard ossf/scorecard-action ossf/osv-schema ossf/package-analysis ossf/allstar
+DependencyTrack/dependency-track DependencyTrack/hyades DependencyTrack/frontend DependencyTrack/dependency-track-gh-action
+spdx/tools-python spdx/tools-java spdx/spdx-spec spdx/spdx-online-tools
+microsoft/sbom-tool microsoft/component-detection microsoft/sbom-tool-action
+interlynk-io/sbomqs interlynk-io/sbomex devops-kung-fu/bomber snyk/cli
+goreleaser/goreleaser goreleaser/goreleaser-action ko-build/ko GoogleContainerTools/distroless GoogleContainerTools/kaniko
+chainguard-dev/melange chainguard-dev/apko wolfi-dev/os in-toto/in-toto in-toto/attestation in-toto/witness
+argoproj/argo-cd argoproj/argo-workflows argoproj/argo-rollouts fluxcd/flux2 fluxcd/source-controller helm/helm istio/istio linkerd/linkerd2
+cilium/cilium envoyproxy/envoy envoyproxy/gateway containerd/containerd opencontainers/runc moby/moby docker/buildx docker/build-push-action docker/cli
+grafana/grafana grafana/loki grafana/tempo grafana/k6 prometheus/prometheus prometheus/node_exporter prometheus-operator/prometheus-operator
+open-telemetry/opentelemetry-collector open-telemetry/opentelemetry-java open-telemetry/opentelemetry-python open-telemetry/opentelemetry-collector-contrib open-telemetry/opentelemetry-go jaegertracing/jaeger
+kubernetes/kubernetes kubernetes/minikube kubernetes-sigs/kind kubernetes-sigs/kustomize kubernetes-sigs/cluster-api kubernetes-sigs/kubebuilder kubernetes-sigs/external-dns kubernetes/ingress-nginx kubernetes-sigs/metrics-server
+hashicorp/terraform hashicorp/vault hashicorp/consul hashicorp/nomad hashicorp/packer getsops/sops cert-manager/cert-manager traefik/traefik caddyserver/caddy
+projectcalico/calico rook/rook longhorn/longhorn minio/minio etcd-io/etcd tektoncd/pipeline tektoncd/cli knative/serving kedacore/keda crossplane/crossplane backstage/backstage vmware-tanzu/velero
+kyverno/kyverno open-policy-agent/opa open-policy-agent/gatekeeper falcosecurity/falco
+python/mypy pypa/pip pypa/pipx pypa/build pypa/setuptools pypa/twine pypa/gh-action-pypi-publish psf/black psf/requests pallets/flask pallets/click django/django tiangolo/fastapi encode/httpx pydantic/pydantic astral-sh/ruff astral-sh/uv numpy/numpy pandas-dev/pandas scikit-learn/scikit-learn pytorch/pytorch tensorflow/tensorflow huggingface/transformers
+nodejs/node npm/cli expressjs/express facebook/react vercel/next.js microsoft/vscode microsoft/TypeScript angular/angular vuejs/core sveltejs/svelte denoland/deno
+rust-lang/rust rust-lang/cargo tokio-rs/tokio serde-rs/serde BurntSushi/ripgrep sharkdp/bat golang/go gin-gonic/gin spf13/cobra
+spring-projects/spring-boot spring-projects/spring-framework apache/maven apache/kafka apache/spark apache/airflow apache/camel apache/logging-log4j2 quarkusio/quarkus micronaut-projects/micronaut-core google/guava square/okhttp JetBrains/kotlin
+dotnet/runtime dotnet/aspnetcore NuGet/NuGet.Client ruby/ruby rails/rails rubygems/rubygems laravel/framework composer/composer symfony/symfony
+home-assistant/core jenkinsci/jenkins go-gitea/gitea nextcloud/server mastodon/mastodon signalapp/Signal-Server bitwarden/server matrix-org/synapse keycloak/keycloak ory/hydra zitadel/zitadel authelia/authelia supabase/supabase appwrite/appwrite directus/directus strapi/strapi hasura/graphql-engine
+redis/redis valkey-io/valkey elastic/elasticsearch opensearch-project/OpenSearch cockroachdb/cockroach pingcap/tidb vectordotdev/vector fluent/fluent-bit fluent/fluentd influxdata/influxdb influxdata/telegraf VictoriaMetrics/VictoriaMetrics thanos-io/thanos cortexproject/cortex openfaas/faas nats-io/nats-server rabbitmq/rabbitmq-server
+actions/checkout actions/runner actions/toolkit actions/upload-artifact actions/download-artifact actions/attest-sbom actions/attest-build-provenance github/codeql-action github/docs advanced-security/spdx-dependency-submission-action
+aws/aws-cli aws/aws-sdk-go-v2 aws/karpenter-provider-aws awslabs/aws-lambda-powertools-python Azure/azure-sdk-for-python Azure/azure-cli GoogleCloudPlatform/terraform-google-modules? googleapis/google-cloud-go googleapis/google-cloud-python firebase/firebase-tools
+apache/dubbo apache/skywalking apache/shardingsphere apache/flink apache/beam apache/superset apache/nifi apache/tomcat apache/httpd apache/zookeeper apache/pulsar apache/doris apache/druid
+oauth2-proxy/oauth2-proxy gruntwork-io/terragrunt opentofu/opentofu pulumi/pulumi ansible/ansible saltstack/salt puppetlabs/puppet chef/chef rundeck/rundeck jenkins-x/jx concourse/concourse drone/drone woodpecker-ci/woodpecker gitlab-org/cli

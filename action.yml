@@ -1,0 +1,57 @@
+name: SBOM-Path-Guard
+description: Fails the build when the SBOM a workflow writes is not the SBOM it later reads.
+branding: {icon: shield, color: blue}
+inputs:
+  path:
+    description: Folder to check. The workflows in its .github/workflows folder are read.
+    default: "."
+  fail-on:
+    description: "Lowest level that fails the build: error, warning, info or never."
+    default: error
+  upload-sarif:
+    description: "true shows findings in the repository's Security tab. The job needs permission security-events: write."
+    default: "false"
+  sarif-file:
+    description: Where the SARIF report is written.
+    default: sbompath.sarif
+outputs:
+  result:
+    description: Exit code of the check. 0 means no problems at the chosen level.
+    value: ${{ steps.check.outputs.code }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install SBOM-Path-Guard
+      shell: bash
+      run: python -m pip install --quiet "$ACTION_PATH"
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+    - name: Check SBOM paths
+      id: check
+      shell: bash
+      env:
+        SBOMPATH_PATH: ${{ inputs.path }}
+        SBOMPATH_FAIL_ON: ${{ inputs.fail-on }}
+        SBOMPATH_SARIF: ${{ inputs.sarif-file }}
+      run: |
+        set +e
+        sbompath scan "$SBOMPATH_PATH" --format sarif -o "$SBOMPATH_SARIF" --fail-on never
+        sbompath scan "$SBOMPATH_PATH" --format markdown --fail-on never >> "$GITHUB_STEP_SUMMARY"
+        sbompath scan "$SBOMPATH_PATH" --format github --fail-on "$SBOMPATH_FAIL_ON"
+        echo "code=$?" >> "$GITHUB_OUTPUT"
+        exit 0
+    - name: Show findings in the Security tab
+      if: ${{ inputs.upload-sarif == 'true' }}
+      uses: github/codeql-action/upload-sarif@v3
+      with:
+        sarif_file: ${{ inputs.sarif-file }}
+        category: sbom-path-guard
+    - name: Fail the build if problems were found
+      if: ${{ steps.check.outputs.code != '0' }}
+      shell: bash
+      env:
+        CODE: ${{ steps.check.outputs.code }}
+      run: exit "$CODE"

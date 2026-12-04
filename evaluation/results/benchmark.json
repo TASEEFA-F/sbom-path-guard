@@ -1,0 +1,131 @@
+{
+ "n_cases": 350,
+ "n_negative": 80,
+ "results": {
+  "sbompath": {
+   "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "counts": [
+    270,
+    0,
+    0
+   ],
+   "by_rule": {
+    "R1": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 75,
+     "fp": 0,
+     "fn": 0
+    },
+    "R2": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 25,
+     "fp": 0,
+     "fn": 0
+    },
+    "R3": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 25,
+     "fp": 0,
+     "fn": 0
+    },
+    "R4": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 95,
+     "fp": 0,
+     "fn": 0
+    },
+    "R5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 25,
+     "fp": 0,
+     "fn": 0
+    },
+    "R6": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 25,
+     "fp": 0,
+     "fn": 0
+    }
+   }
+  },
+  "naive_regex": {
+   "overall": {
+    "precision": 0.789,
+    "recall": 0.278,
+    "f1": 0.411
+   },
+   "counts": [
+    75,
+    20,
+    195
+   ],
+   "by_rule": {
+    "R1": {
+     "precision": 0.789,
+     "recall": 1.0,
+     "f1": 0.882,
+     "tp": 75,
+     "fp": 20,
+     "fn": 0
+    },
+    "R2": {
+     "precision": 1.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 25
+    },
+    "R3": {
+     "precision": 1.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 25
+    },
+    "R4": {
+     "precision": 1.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 95
+    },
+    "R5": {
+     "precision": 1.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 25
+    },
+    "R6": {
+     "precision": 1.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 25
+    }
+   }
+  }
+ },
+ "sbompath_errors": []
+}
