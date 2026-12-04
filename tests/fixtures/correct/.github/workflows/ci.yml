@@ -1,0 +1,23 @@
+name: CI with SBOM (consistent)
+on: [push]
+env:
+  SBOM_FILE: sbom.cdx.json
+jobs:
+  sbom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: syft dir:. -o cyclonedx-json=$SBOM_FILE
+      - run: grype sbom:${{ env.SBOM_FILE }} --fail-on high
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sbom
+          path: ${{ env.SBOM_FILE }}
+  verify:
+    runs-on: ubuntu-latest
+    needs: sbom
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: sbom
+      - run: trivy sbom sbom.cdx.json
